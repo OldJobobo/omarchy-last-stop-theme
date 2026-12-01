@@ -1,0 +1,66 @@
+# Last Stop — Midnight Roadside Fog & Dreamcore Haze (OldJobobo)
+# Deep petroleum slate, warm parchment sodium light, misty station teal, and dusk periwinkle.
+# Canonical Omarchy 4.5+ semantic palette; mirrored in last-stop-base24.yaml.
+mode = "dark"
+
+accent = "#a9a9c7"
+active_border_color = "#d8d8e7"
+cursor = "#c6baac"
+
+selection = "#324145"
+selection_foreground = "#d7ded8"
+selection_background = "#324145"
+
+muted = "#849f84"
+
+# Native Hyprland window borders (rendered by Omarchy's hyprland.lua.tpl)
+hyprland_active_border = "rgb(a9a9c7) rgb(90b8b8) rgb(c6a7c6) 35deg"
+hyprland_inactive_border = "#324145"
+
+# Petroleum slate surface ramp
+background = "#1e282a"
+dark_background = "#171e20"
+darker_background = "#0f1415"
+lighter_background = "#273437"
+
+# Sodium-haze parchment foreground ramp
+foreground = "#c6baac"
+dark_foreground = "#a0a6a0"
+light_foreground = "#d0c8bc"
+bright_foreground = "#d7ded8"
+
+# Roadside dusk accents (base08-base0F)
+red = "#b78f8f"
+orange = "#c2c2a0"
+yellow = "#c2c2a0"
+green = "#98bc98"
+cyan = "#90b8b8"
+blue = "#a9a9c7"
+magenta = "#c6a7c6"
+brown = "#616150"
+
+# Bright ANSI companions (base12-base17)
+bright_red = "#e3d2d2"
+bright_yellow = "#e1e1d0"
+bright_green = "#c8dcc8"
+bright_cyan = "#bad7d7"
+bright_blue = "#d8d8e7"
+bright_magenta = "#e4d1e4"
+
+# Explicit ANSI compatibility mirrors
+color0 = "#1e282a"
+color1 = "#b78f8f"
+color2 = "#98bc98"
+color3 = "#c2c2a0"
+color4 = "#a9a9c7"
+color5 = "#c6a7c6"
+color6 = "#90b8b8"
+color7 = "#c6baac"
+color8 = "#849f84"
+color9 = "#e3d2d2"
+color10 = "#c8dcc8"
+color11 = "#e1e1d0"
+color12 = "#d8d8e7"
+color13 = "#e4d1e4"
+color14 = "#bad7d7"
+color15 = "#d7ded8"

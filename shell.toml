@@ -1,0 +1,149 @@
+# Last Stop — midnight roadside fog, warm sodium haze, and muted VHS dusk.
+# Omarchy 4 visuals only: layout, plugins, and font faces stay user-owned.
+
+[bar]
+background = "#171e20"
+background-alpha = 1.0
+text = "#c6baac"
+active = "#a9a9c7"
+scale-with-font = true
+size-horizontal = 28
+size-vertical = 30
+
+[hyprland]
+active-border = "rgb(a9a9c7) rgb(90b8b8) rgb(c6a7c6) 35deg"
+active-border-foreground = "rgb(d8d8e7) rgb(bad7d7) rgb(e4d1e4) 35deg"
+
+[controls]
+normal-color = "#c6baac"
+normal-fill-alpha = 0.04
+normal-border = "#849f84"
+normal-border-width = 1
+normal-border-alpha = 0.55
+
+hover-cursor-color = "#d7ded8"
+hover-cursor-fill-alpha = 0.08
+hover-cursor-border = "rgb(a9a9c7) rgb(90b8b8) 35deg"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.9
+
+focus-color = "#d7ded8"
+focus-fill-alpha = 0.1
+focus-border = "rgb(a9a9c7) rgb(90b8b8) 35deg"
+focus-border-width = 1
+focus-border-alpha = 1.0
+
+selected-color = "#d7ded8"
+selected-fill-alpha = 0.16
+selected-border = "#a9a9c7"
+selected-border-width = "0 0 0 2"
+selected-border-alpha = 1.0
+
+pressed-fill-alpha = 0.22
+selection-fill-alpha = 0.28
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+panel-padding = 18
+panel-gap = 14
+popup-padding = 14
+row-gap = 4
+row-padding-x = 12
+control-gap = 8
+
+[font]
+base-size = 12
+
+[popups]
+background = "#273437"
+background-alpha = 1.0
+text = "#c6baac"
+border = "hyprland.active-border"
+border-alpha = 1.0
+border-width = 2
+
+[tooltip]
+background = "#171e20"
+background-alpha = 0.98
+text = "#d7ded8"
+border = "#90b8b8"
+border-alpha = 0.9
+border-width = 1
+
+[notifications]
+background = "#1e282a"
+background-alpha = 1.0
+text = "#c6baac"
+border = "hyprland.active-border"
+border-alpha = 1.0
+border-width = 2
+countdown = "#90b8b8"
+
+[launcher]
+background = "#1e282a"
+background-alpha = 0.96
+text = "#c6baac"
+border = "hyprland.active-border-foreground"
+border-alpha = 1.0
+border-width = 2
+scrim = "#0f1415"
+scrim-alpha = 0.65
+selected-background = "#324145"
+selected-background-alpha = 1.0
+selected-text = "#d7ded8"
+selected-border = "#a9a9c7"
+selected-border-alpha = 1.0
+selected-border-width = "0 0 0 2"
+
+[menu]
+background = "#1e282a"
+background-alpha = 1.0
+text = "#c6baac"
+border = "hyprland.active-border-foreground"
+border-alpha = 1.0
+border-width = 2
+scrim = "#0f1415"
+scrim-alpha = 0.65
+selected-background = "#324145"
+selected-background-alpha = 1.0
+selected-text = "#d7ded8"
+selected-border = "#a9a9c7"
+selected-border-alpha = 1.0
+selected-border-width = "0 0 0 2"
+
+[polkit]
+background = "#171e20"
+background-alpha = 1.0
+text = "#d7ded8"
+text-error = "#e3d2d2"
+border = "hyprland.active-border-foreground"
+border-error = "#b78f8f"
+border-alpha = 1.0
+border-width = 2
+scrim = "#0f1415"
+scrim-alpha = 0.72
+accent = "#a9a9c7"
+
+[lock]
+background = "#171e20"
+background-alpha = 1.0
+text = "#d7ded8"
+placeholder = "#90b8b8"
+text-error = "#e3d2d2"
+border = "hyprland.active-border"
+border-active = "hyprland.active-border-foreground"
+border-error = "#b78f8f"
+border-alpha = 1.0
+border-width = 2
+selection = "#324145"
+selection-alpha = 0.85
+
+[image-picker]
+scrim = "#0f1415"
+scrim-alpha = 0.6
+text = "#d7ded8"
+selected-border = "hyprland.active-border-foreground"
+selected-border-alpha = 1.0
+unselected-border = "#849f84"
+unselected-border-alpha = 0.45

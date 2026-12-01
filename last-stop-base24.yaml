@@ -1,0 +1,36 @@
+system: "base24"
+name: "Last Stop"
+slug: "last-stop"
+author: "OldJobobo"
+variant: "dark"
+
+palette:
+  # --- midnight station fog & parchment ramp ---
+  base00: "#1E282A" # Petrol Mist     - default background
+  base01: "#273437" # Canopy Underlit - lighter background
+  base02: "#324145" # Wet Tarmac      - selection background
+  base03: "#849F84" # Fogged Sage     - comments / muted text
+  base04: "#A0A6A0" # Overcast Ash    - dark foreground
+  base05: "#C6BAAC" # Sodium Haze     - default foreground
+  base06: "#D0C8BC" # Warm Glass      - light foreground
+  base07: "#D7DED8" # Tube Glow       - brightest foreground
+
+  # --- roadside neon & VHS signal accents ---
+  base08: "#B78F8F" # Dusty Neon Rose - red / error
+  base09: "#C2C2A0" # Canopy Sodium   - orange / warning
+  base0A: "#C2C2A0" # Headlight Fog   - yellow
+  base0B: "#98BC98" # Fluorescent Hum - green
+  base0C: "#90B8B8" # Station Teal    - cyan
+  base0D: "#A9A9C7" # Dusk Periwinkle - blue
+  base0E: "#C6A7C6" # VHS Lilac       - magenta
+  base0F: "#616150" # Weathered Wood  - brown / special
+
+  # --- base24 extension ---
+  base10: "#171E20" # Highway Night   - darker background
+  base11: "#0F1415" # Horizon Void    - darkest background
+  base12: "#E3D2D2" # Pale Rose       - bright red
+  base13: "#E1E1D0" # Mist Lamp       - bright yellow
+  base14: "#C8DCC8" # Soft Sage       - bright green
+  base15: "#BAD7D7" # Vapor Teal      - bright cyan
+  base16: "#D8D8E7" # Moonlit Violet  - bright blue
+  base17: "#E4D1E4" # Static Lavender - bright magenta

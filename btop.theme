@@ -1,0 +1,59 @@
+# Last Stop — midnight petrol mist, sodium haze, and muted VHS dusk
+
+# Core surface and typography
+theme[main_bg]="#1e282a"
+theme[main_fg]="#c6baac"
+theme[title]="#c6a7c6"
+theme[hi_fg]="#bad7d7"
+
+# Selection and secondary text
+theme[selected_bg]="#324145"
+theme[selected_fg]="#d7ded8"
+theme[inactive_fg]="#849f84"
+theme[graph_text]="#a0a6a0"
+theme[meter_bg]="#273437"
+theme[proc_misc]="#c6a7c6"
+
+# Box outlines and dividers
+theme[cpu_box]="#90b8b8"
+theme[mem_box]="#98bc98"
+theme[net_box]="#a9a9c7"
+theme[proc_box]="#c6a7c6"
+theme[div_line]="#324145"
+
+# Meter and graph gradients
+theme[temp_start]="#90b8b8"
+theme[temp_mid]="#c2c2a0"
+theme[temp_end]="#b78f8f"
+
+theme[cpu_start]="#90b8b8"
+theme[cpu_mid]="#a9a9c7"
+theme[cpu_end]="#d8d8e7"
+
+theme[free_start]="#324145"
+theme[free_mid]="#849f84"
+theme[free_end]="#98bc98"
+
+theme[cached_start]="#90b8b8"
+theme[cached_mid]="#c2c2a0"
+theme[cached_end]="#e1e1d0"
+
+theme[available_start]="#90b8b8"
+theme[available_mid]="#98bc98"
+theme[available_end]="#c8dcc8"
+
+theme[used_start]="#a9a9c7"
+theme[used_mid]="#c6a7c6"
+theme[used_end]="#b78f8f"
+
+theme[download_start]="#90b8b8"
+theme[download_mid]="#a9a9c7"
+theme[download_end]="#d8d8e7"
+
+theme[upload_start]="#c2c2a0"
+theme[upload_mid]="#c6a7c6"
+theme[upload_end]="#e4d1e4"
+
+theme[process_start]="#90b8b8"
+theme[process_mid]="#a9a9c7"
+theme[process_end]="#b78f8f"

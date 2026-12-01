@@ -1,0 +1,6 @@
+.work/
+frameshot.toml
+.DS_Store
+*.bak
+*.swp
+*~
