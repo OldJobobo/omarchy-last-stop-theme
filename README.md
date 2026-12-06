@@ -32,7 +32,7 @@ omarchy theme set last-stop
 
 ![Last Stop wallpaper contact sheet — nine Chromoth-unified midnight roadside and VHS dreamcore stills](wallpaper-contact-sheet.jpg)
 
-Nine 4K stills in `backgrounds/` (`10.2 MiB`), one matching 5-second fog-emergence boot intro in `backgrounds/intros/` (`4.9 MiB`), and four 6-second seamless loops in `backgrounds/loops/` (`15.7 MiB`), all unified through [Chromoth](https://github.com/OldJobobo/chromoth) against a smooth 32-tone Last Stop fog palette with balanced fluted glass prism refraction, liquid echo trails, warm sodium halation, subtle chromatic aberration, and two-stage Chromoth-blended CRT/VHS animation isolated inside the TV and drive-in screens.
+Twelve 4K stills in `backgrounds/` (`13.7 MiB`), one matching 5-second fog-emergence boot intro in `backgrounds/intros/` (`4.9 MiB`), and four 6-second seamless loops in `backgrounds/loops/` (`15.7 MiB`), all unified through [Chromoth](https://github.com/OldJobobo/chromoth) against a smooth 32-tone Last Stop fog palette with balanced fluted glass prism refraction, liquid echo trails, warm sodium halation, subtle chromatic aberration, and two-stage Chromoth-blended CRT/VHS animation isolated inside the TV and drive-in screens.
 
 | File | Title | Treatment | Motion Assets |
 | :--- | :--- | :--- | :--- |
@@ -45,6 +45,9 @@ Nine 4K stills in `backgrounds/` (`10.2 MiB`), one matching 5-second fog-emergen
 | `backgrounds/07-highway-lamp.jpg` | Highway Lamp | 4K · Fluted prism + liquid echo + sodium halation | Still |
 | `backgrounds/08-tidal-shelter.jpg` | Tidal Bus Shelter | 4K · Fluted prism + liquid echo + sodium halation | Still |
 | `backgrounds/09-motel-crt.jpg` | Motel Room CRT | 4K · Fluted prism + liquid echo + CRT screen mask | Screen-only TV loop (`loops/09-motel-crt.mp4`) |
+| `backgrounds/10-highway-101-cliffs.jpg` | Highway 101 Cliffs | 4K · Fluted prism + liquid echo + sodium halation | Still |
+| `backgrounds/11-coastal-truss-bridge.jpg` | Coastal Truss Bridge | 4K · Fluted prism + liquid echo + sodium halation | Still |
+| `backgrounds/12-old-growth-turnout.jpg` | Old-Growth Turnout | 4K · Fluted prism + liquid echo + sodium halation | Still |
 
 ## Boot Unlock Screen (Plymouth)
 
@@ -75,3 +78,4 @@ omarchy plymouth set '#1e282a' '#c6baac' ~/.config/omarchy/themes/last-stop/unlo
 
 - **Theme palette, shell styling, and `02`–`09`:** OldJobobo
 - **Roadside photography (`01-midnight-station.jpg`):** Original photography from the theme's source wallpaper collection.
+- **Pacific Northwest coastal stills (`10`–`12`):** [@salmun-nister](https://github.com/salmun-nister)
